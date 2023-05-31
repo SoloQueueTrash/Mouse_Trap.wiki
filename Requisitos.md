@@ -1,4 +1,4 @@
-## Descrição do sistema
+# Descrição do sistema
 
 A ratoeira foi projetada para permitir a captura de fotografias do que está em seu interior e ser controlada por meio de
 uma aplicação móvel. Quando ocorre a deteção de algo no interior da ratoeira, esta deve enviar uma notificação,
@@ -13,7 +13,7 @@ ratoeira, permitindo ao utilizador gerir várias ratoeiras simultaneamente.
 Através da aplicação móvel, o utilizador tem o controlo total sobre as ratoeiras, podendo visualizar o estado atual da
 porta (aberta/fechada), solicitar novas fotografias, abrir e fechar a porta conforme desejado.
 
-### Requisitos Não Funcionais
+# Requisitos Não Funcionais
 
 - Aviso para o dono deve demorar menos de 3s;
 - Abrir/fechar a porta deve demorar menos de 3s;
@@ -22,7 +22,7 @@ porta (aberta/fechada), solicitar novas fotografias, abrir e fechar a porta conf
 - A ratoeira deve ser fácil de mover e de montar/desmontar;
 - Um utilizador deve apenas conseguir controlar as suas ratoeiras.
 
-## Requisitos Funcionais
+# Requisitos Funcionais
 
 | Input                                              | Output                                                                         |
 |----------------------------------------------------|--------------------------------------------------------------------------------|
@@ -31,7 +31,7 @@ porta (aberta/fechada), solicitar novas fotografias, abrir e fechar a porta conf
 | Na aplicação, clicar botão de tirar foto           | Tirar foto e enviar para aplicação                                             |
 | Contador chegar ao fim                             | Fechar a porta; Atualizar status da porta na aplicação                         |
 
-## Formulário de requisitos
+# Formulário de requisitos
 
 |                  |                                                                                                                                                     |
 |------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
